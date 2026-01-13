@@ -1,8 +1,11 @@
+# Summary
 `dissent` is the variable that is visible on several pieces of UI, and represents the percentage of dissent in the nation.<br>
 The variable is 1 to 1%, which means that adding for example, 25 to the variable will result in an addition of 25% to dissent.
 
+# When Changing Dissent
 However, `dissent` is merely the final calculation as completed in `common/scripted_effects/dpolitics_effects` in the `recalculate_dissent` function. This function should be called everytime you modify the `dissent_base` variable, which is the actual base value of dissent.
 
+# Dissent Modifier Creation
 Creating modifiers for dissent can be slightly tedious, but it's necessary for it to work. When creating a modifier, you will typically use a `custom_modifier_tooltip` to display the rate of change for dissent. Dissent updates every week so be sure to make any localisation you create align with that fact. You can view existing tooltips in a language's tooltips localisation file. You will need to do the following to implement this in totality:
 
 You can view the existing implementations of traits or ideas to get an idea of how to implement it, heres one:
