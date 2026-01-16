@@ -91,5 +91,5 @@ if = {
 ```
 Of course, this will be different if you're trying to implement a formable or do more complex things. But this is the gist.
 # Other Notes
-If you can, please follow this as closely as possible if you plan on contributing back to `main`:
+If you can, please match colors with this as closely as possible if you plan on contributing back to `main`:
 ![A large and comprehensive color code, specifically a modified version of the highly inclusive color code.](https://media.discordapp.net/attachments/1459463866449793024/1460011647845535856/image.png?ex=6969fa8e&is=6968a90e&hm=2a36f9aeb711a85a623eb02e43ac798d96c579a02f75a1a5175cc113bcd803cb&=&format=webp&quality=lossless&width=349&height=960)
